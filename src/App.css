@@ -1,0 +1,24 @@
+.app-container {
+  width: min(980px, 92%);
+  margin: 32px auto 48px;
+}
+
+.todo-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    width: min(100%, 92%);
+    margin-top: 20px;
+  }
+
+  .todo-card {
+    padding: 20px;
+  }
+}
